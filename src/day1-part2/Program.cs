@@ -18,6 +18,6 @@
         }
         var top3 = numberDictionary.OrderBy(x => x.Value).Take(3).ToArray();
         var result = top3[0].Key * top3[1].Key * top3[2].Key;
-        Console.WriteLine($"The result day 1 question 1 is: {result}");
+        Console.WriteLine($"The result day 1 question 2 is: {result}");
     }
 }
