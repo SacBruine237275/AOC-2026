@@ -71,7 +71,7 @@ dotnet build adventofcode2026.slnx
 | Jour | Partie 1 | Partie 2 |
 |:----:|:--------:|:--------:|
 | 1    | ⭐       | ⭐       |
-| 2    | ⭐       |        |
+| 2    | ⭐       | ⭐      |
 
 ---
 
