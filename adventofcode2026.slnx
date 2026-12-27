@@ -1,7 +1,8 @@
 <Solution>
-  <Project Path="src/day2-part1/day2-part1.csproj" Id="a2f06063-3764-4c77-99ad-a5b3422af65d" />
-  <Project Path="src/day2-part2/day2-part2.csproj" Id="67c58795-90ea-48a2-a90d-9ce08c2734de" />
   <Project Path="src/day1-part1/day1-part1.csproj" />
   <Project Path="src/day1-part2/day1-part2.csproj" />
+  <Project Path="src/day2-part1/day2-part1.csproj" Id="a2f06063-3764-4c77-99ad-a5b3422af65d" />
+  <Project Path="src/day2-part2/day2-part2.csproj" Id="67c58795-90ea-48a2-a90d-9ce08c2734de" />
   <Project Path="src/day3-part1/day3-part1.csproj" Id="7d8e3f46-21c1-4764-b11d-2a1923ab7f82" />
+  <Project Path="src/day3-part2/day3-part2.csproj" Id="5d8882b3-796b-4419-9c95-815be8ee686e" />
 </Solution>
