@@ -72,6 +72,7 @@ dotnet build adventofcode2026.slnx
 |:----:|:--------:|:--------:|
 | 1    | ⭐       | ⭐       |
 | 2    | ⭐       | ⭐      |
+| 3    | ⭐       |       |
 
 ---
 
@@ -129,3 +130,5 @@ dotnet build adventofcode2026.slnx
 | Day | Part 1 | Part 2 |
 |:---:|:------:|:------:|
 | 1   | ⭐     | ⭐     |
+| 2    | ⭐       | ⭐      |
+| 3    | ⭐       |       |

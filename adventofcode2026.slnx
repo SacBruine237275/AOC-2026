@@ -3,4 +3,5 @@
   <Project Path="src/day2-part2/day2-part2.csproj" Id="67c58795-90ea-48a2-a90d-9ce08c2734de" />
   <Project Path="src/day1-part1/day1-part1.csproj" />
   <Project Path="src/day1-part2/day1-part2.csproj" />
+  <Project Path="src/day3-part1/day3-part1.csproj" Id="7d8e3f46-21c1-4764-b11d-2a1923ab7f82" />
 </Solution>
